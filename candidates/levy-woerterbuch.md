@@ -8,7 +8,7 @@ added: 31-Oct-2026
 checked: 30-Nov-2026: the levy-dictionaries transcription (owner's suggestion), checked against the scan of vol. 1 (p. 289); the 1924 edition's scans not checked
 why: A lexicon that complements the Jastrow and BDB work in Bekiut.
 scans: archive.org, first edition (Toronto: [vol. 1](https://archive.org/details/neuhebrischesu01levyuoft), [vol. 2](https://archive.org/details/neuhebrischesu02levyuoft), [vol. 3](https://archive.org/details/neuhebrischesu03levy), [vol. 4](https://archive.org/details/neuhebrischesu04levy)).
-existing: German transcription of the 2nd edition (1924, with Fleischer's and Goldschmidt's supplements at their entries; 19,503 entries) and of Levy's *Chaldäisches Wörterbuch über die Targumim* (7,232 entries), as JSON and DSL, CC BY 4.0: [mitkin89/levy-dictionaries](https://github.com/mitkin89/levy-dictionaries) ([doi:10.5281/zenodo.24465108](https://doi.org/10.5281/zenodo.24465108)), by Igor Mendel Itkin, 2026; a working transcription made with Claude, not fully proofread against the print. No English translation found.
+existing: German transcription of the 2nd edition (1924, with Fleischer's and Goldschmidt's supplements at their entries; 19,503 entries) and of Levy's *Chaldäisches Wörterbuch über die Targumim* (7,232 entries), as JSON and DSL, CC BY 4.0: [mitkin89/levy-dictionaries](https://github.com/mitkin89/levy-dictionaries) ([doi:10.5281/zenodo.24465108](https://doi.org/10.5281/zenodo.24465108)), by Igor Mendel Itkin, 2026; a working transcription made with Claude, not fully proofread against the print.
 ---
 
 Very large: about 12.7 million characters of German and Hebrew in the Talmud and Midrash dictionary alone.
