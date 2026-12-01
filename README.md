@@ -40,6 +40,11 @@ The full checklist from a candidate to a live reader is in
   Frankfurt and Halle digital collections (scans only, no usable OCR so far), HathiTrust full text, and the
   Dicta and Bar-Ilan corpora.
 - Frankfurt's scans of Löw's Flora have no OCR text layer (checked 31-Oct-2026). Check other scans the same way.
+  Igor Mendel Itkin has since transcribed all four volumes of the Flora from those scans:
+  [mitkin89/loew-flora-der-juden](https://github.com/mitkin89/loew-flora-der-juden) (CC BY 4.0, 1-Dec-2026),
+  27,179 paragraphs with the printed page numbers, plus the plant-name index and 399 plant profiles. It is a working
+  transcription made with Claude, not proofread against the print (7,013 readings marked `[?]`, the Syriac unchecked),
+  so check pages against the scans before using it in the Flora reader.
 - **Cost of one full work** (Nov-2026 prices): about 500 pages per volume × about $0.10 per page for OCR and
   about $0.08 per page for translation with Claude Opus 5.5 through OpenRouter.
 - **OCR at no cost per page:** for works mostly in one script (Hebrew, Syriac, Latin and the like), the
