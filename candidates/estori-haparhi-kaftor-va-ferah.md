@@ -13,3 +13,21 @@ existing: Hebrew Wikisource has only a stub ([כפתור ופרח](https://he.wi
 ---
 
 Base text: Luncz 1897–99 (Luncz died in 1918; public domain), checked against Edelmann 1852 and the 1549 printing. Long, so a reader could start with the chapters on plants, coins and measures, which serve the Talmud realia readers best. Suggested by the owner, 26-Nov-2026, from the Hebrew Wikisource inventory.
+
+**Scope (owner, 04-Dec-2026): the geography and realia, not the halakhah.** Luncz's list of chapters (*Simanei ha-perakim*, part 1, PDF pp. 46–49) prints the geographical chapters in large bold type, which makes the choice easy. The PDF pages below are HebrewBooks pages, from the running heads (a chapter can start one page earlier, mid-page).
+
+| Chapter | Subject (from Luncz's list) | PDF pages | Take? |
+|---|---|---|---|
+| 6 | Jerusalem and the Temple Mount; Beit Ḥoneyo, Beit Pagi, Zion, Hebron, Sinai | pt 1, 114–162 | **yes** |
+| 7 | The Jordan, Beit She'an, Gaza, Ashkelon, Tiberias | pt 1, 163–184 | **yes** |
+| 8 | Towns walled since Joshua | pt 1, 185 | **yes** |
+| 9 | Places outside the Land that lie "opposite" it (the Mediterranean islands, R. Judah's view) | pt 1, 186–192 | **yes** |
+| 11 | The borders of the Land of Israel and its *teḥumim*: the Brook of Egypt (Wadi al-Arish), Mount Hor (Jabal al-Aqra'), Hamath; the extent of the first and second conquests (to Kziv); towns, the *ma'amadot*; the main geographical chapter | pt 1, 288–354 | **yes** |
+| 16 | Weights of the coins and the measures (with some laws of priestly gifts) | pt 2, 7–58 | **yes** (realia) |
+| 14 | The division between the Land and abroad; the rainbow on the horizon of Jerusalem; the second festival day | pt 1, 386–400 | partly |
+| 47 | Sabbatical-year work, and the land that Moses conquered (Transjordan) | pt 2, 259–287 | the Transjordan part |
+| 10 | What the returnees from Egypt and from Babylonia conquered; holiness of the Land (mostly law) | pt 1, 193–287 | later, if wanted |
+| 56–60 | *Kil'ayim* (seeds, trees, vineyard, animals, cloth): law, but full of plant names | pt 2, ~369–415 | later, if wanted |
+| 1–5, 12–13, 15, 17–46, 48–55 | Terumot, tithes, ḥallah, the Sabbatical year, the calendar and other laws | – | no |
+
+The core (chs. 6–9, 11, 16) is about 190 pages of the 905. Front matter: Luncz's preface, notes and the biography of the author (pt 1, PDF pp. 1–45); the indexes of names, books and places at the end of part 2 (pp. 416–487) can serve a place index. OCR: the whole of both parts is in Kaggle batch 3 (04-Dec-2026), because OCR costs nothing; translate only the chosen chapters. Test pages (pt 1 p. 300, pt 2 p. 30) read almost without error (square type, scale 1.0).
