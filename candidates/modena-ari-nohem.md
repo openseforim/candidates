@@ -4,7 +4,7 @@ title_he: ארי נוהם
 author: Judah Aryeh (Leone) Modena (1571–1648)
 published: written 1639; ed. J. Fürst, Leipzig 1840; ed. N. S. Libowitz, Jerusalem 1929 (reprinted 1970)
 language: Hebrew
-status: proposed
+status: researched
 added: 23-Nov-2026
 checked: 23-Nov-2026: HathiTrust, archive.org, Open Library and the Project Ben-Yehuda catalogue; 05-Dec-2026: the NLI copy (PDF read page by page at intervals); HebrewBooks #23812 not opened (its listing is said to flag missing pages)
 why: The first sustained attack on Kabbalah and on the antiquity of the Zohar, by a rabbi: thirty-one chapters arguing that Rabbi Shimon bar Yoḥai did not write the Zohar. A key text in the history of Jewish criticism, and the background to Emden's later *Mitpaḥat Sefarim*.

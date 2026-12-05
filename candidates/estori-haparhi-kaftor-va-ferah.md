@@ -4,7 +4,7 @@ title_he: כפתור ופרח
 author: Ishtori (Estori) ha-Parḥi (1280–c. 1355)
 published: written in Beit She'an, finished 1322; Venice 1549; ed. Z. H. Edelmann, Berlin 1852; ed. A. M. Luncz, Jerusalem 1897–99
 language: Hebrew
-status: proposed
+status: researched
 added: 26-Nov-2026
 checked: 26-Nov-2026: Hebrew Wikisource (from the Wikisource inventory), English Wikipedia, web search for translations. 04-Dec-2026: HebrewBooks (pages opened), archive.org (search: nothing), HathiTrust (record from a web search; catalog not opened, bot check)
 why: The first Hebrew geography of the Land of Israel, by a Provençal exile who travelled the country for seven years: sites identified with places in the Bible and the Talmud, plants, fruits, coins, weights and measures, and the laws that apply only in the Land. A primary source for Talmudic realia.
