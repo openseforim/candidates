@@ -4,7 +4,8 @@ title_he: ארי נוהם
 author: Judah Aryeh (Leone) Modena (1571–1648)
 published: written 1639; ed. J. Fürst, Leipzig 1840; ed. N. S. Libowitz, Jerusalem 1929 (reprinted 1970)
 language: Hebrew
-status: researched
+status: started
+reader: https://openseforim.org/ari-nohem/
 added: 23-Nov-2026
 checked: 23-Nov-2026: HathiTrust, archive.org, Open Library and the Project Ben-Yehuda catalogue; 05-Dec-2026: the NLI copy (PDF read page by page at intervals); HebrewBooks #23812 not opened (its listing is said to flag missing pages). 08-Dec-2026: Hebrew Wikisource (MediaWiki API: links of the contents page, pages by title prefix, proofreading level of the scan pages)
 why: The first sustained attack on Kabbalah and on the antiquity of the Zohar, by a rabbi: thirty-one chapters arguing that Rabbi Shimon bar Yoḥai did not write the Zohar. A key text in the history of Jewish criticism, and the background to Emden's later *Mitpaḥat Sefarim*.
@@ -15,3 +16,11 @@ existing: No full transcribed text found: Project Ben-Yehuda does not have it an
 Base text: Fürst 1840 (public domain everywhere). Use Libowitz 1929 only to check readings, since its notes may still be in copyright outside the US.
 
 **Type** (NLI copy, checked 05-Dec-2026): Fürst's introduction (from p. III) is in square type; its footnotes, the chapter summaries (to p. XXXII) and Modena's text (pp. 1–97) are in Rashi script. Kraken has read Rashi script before (Sasportas, about one error per line), but only on good images.
+
+**Pilot and research, 09-Dec-2026.** A pilot reader exists on disk (`ari-nohem\`, not published): the author's preface
+(pp. XXI–XXII) and Chapter 1 (pp. 1–5), Hebrew checked against the NLI scan, with English. Modena's text is pp. 1–80
+(three parts: chs. 1–10, 11–23, 24–31); pp. 81–97 are the edition's notes "by an anonymous man". More scans of the
+1840 edition: SUB Hamburg (Public Domain Mark), two BSB copies, Google Books full view. English exists for chapter 29
+only (Y. Dweck, Early Modern Workshop 2009). No full typed text and no full translation were found. Fourteen
+manuscripts are reported (Dweck 2011); the list is not confirmed. Details: `openseforim-scans\scans\modena-ari-nohem\SOURCES.md`;
+background draft and questions for a second model: `ari-nohem\BACKGROUND.md`, `ari-nohem\QUESTIONS_FOR_MODELS.md`.
