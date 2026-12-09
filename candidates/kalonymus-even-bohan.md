@@ -4,7 +4,8 @@ title_he: אבן בחן
 author: Kalonymus ben Kalonymus ben Meir, "Maestro Calo" (1286 – after 1328), of Arles
 published: Written 1322. Naples 1489; Venice 1544–45 (Cornelius Adelkind); Cremona 1558; Sulzbach 1705 (with German); Königsberg 1859; ed. Michael Wolf, Lemberg 1865; critical edition by A. M. Habermann (1950s, in copyright)
 language: Hebrew (rhymed prose, with verse)
-status: researched
+status: started
+reader: https://openseforim.org/even-bohan/
 added: 4-Dec-2026
 checked: 4-Dec-2026: archive.org (search and item records), Sefaria (no text), Open Siddur, the Jewish Encyclopedia and Wikipedia articles, Halper's anthology on Project Gutenberg; Project Ben-Yehuda and HebrewBooks not checked
 why: A satire of 14th-century Provençal Jewish society, of its scholars, rich men and the author himself, in the manner of Bedersi's *Beḥinat 'Olam*, ending in a lament for Israel's sufferings in 1319–22. Known now above all for the passage in which the author wishes he had been born a woman.
