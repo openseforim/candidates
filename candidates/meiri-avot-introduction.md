@@ -4,7 +4,7 @@ title_he: בית הבחירה, הקדמה למסכת אבות (סדר הקבלה
 author: Menaḥem ben Solomon ha-Meiri (1249–c. 1310/1316), Perpignan
 published: written c. 1300 as the opening of his *Beit ha-Beḥirah* on Avot; first printed with the commentary as *Beit Avot*, ed. Ḥayyim Palagi, Salonica: Bezalel Ashkenazi, 1821; then ed. S. G. Stern, Vienna: Adalbert della Torre, 1854; copied and brought up to date by Isaac de Lattes in *Sha'arei Tziyyon* (ed. S. Buber, 1885); critical ed. S. Z. Havlin, *Seder ha-Kabbalah* (Jerusalem and Cleveland: Mekhon Ofek, 1991/1995)
 language: Hebrew
-status: started
+status: done
 reader: https://openseforim.org/meiri-avot-introduction/
 added: 06-Dec-2026
 checked: 06-Dec-2026: Sefaria (no Meiri on Avot: not in the Rishonim on Mishnah or Meiri categories, title lookups, or the links from Avot 1:1), the National Library of Israel record for the 1821 edition, web searches for an English translation, Open Library, the Online Books Page, the HathiTrust catalogue, the Kaufmann Collection (Hungarian Academy of Sciences), and the Feldheim translation's announcement

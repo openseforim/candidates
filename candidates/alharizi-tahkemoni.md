@@ -4,7 +4,7 @@ title_he: תחכמוני
 author: Judah al-Ḥarizi (early 13th century)
 published: Constantinople 1578; ed. P. de Lagarde, Göttingen 1883; ed. A. Kaminka, Warsaw 1899
 language: Hebrew
-status: started
+status: done
 reader: https://openseforim.org/tahkemoni/
 added: 21-Nov-2026
 checked: 21-Nov-2026 (scans); translations and existing Hebrew text not checked

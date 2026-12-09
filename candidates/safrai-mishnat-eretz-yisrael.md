@@ -4,7 +4,7 @@ title_he: משנת ארץ ישראל
 author: Shmuel Safrai (1919–2003), Ze'ev Safrai (b. 1948) and Chana Safrai (1946–2008), with other contributors
 published: Hebrew, in volumes by order and tractate, 2008– : Zeraim (Tel Aviv 2008–16), Moed (Jerusalem 2008–12), Nashim (Jerusalem 2013–19), Avot (Jerusalem 2013), Niddah (Elon Shvut 2019), Tamid and Middot (2020), Kodashim and Tohorot (Kvutsat Yavne 2020–21; Herzog–Tevunot 2022), Preface (Alon Shevut 2023)
 language: Hebrew (modern commentary on the Mishnah)
-status: started
+status: done
 reader: https://openseforim.org/mishnat-eretz-yisrael/
 added: 4-Dec-2026
 checked: 4-Dec-2026: the licence field of each Hebrew version file in Sefaria's public export (gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/), and the English versions there; the printed volumes and the publishers' terms not checked

@@ -4,7 +4,7 @@ title_he: דור דור ודורשיו
 author: Isaac Hirsch Weiss (1815–1905)
 published: 5 vols., Vienna 1871–91 (German title page *Zur Geschichte der jüdischen Tradition*); Vilna 1895 and 1904; Berlin and New York 1923–24; Jerusalem 1963
 language: Hebrew
-status: started
+status: done
 reader: https://openseforim.org/weiss/
 added: 21-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource and the Project Ben-Yehuda catalogue

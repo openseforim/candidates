@@ -4,7 +4,7 @@ title_he: דרכי המשנה
 author: Zacharias Frankel (1801–1875)
 published: Leipzig 1859 (Latin title *Hodegetica in Mischnam*); *Tosafot u-mafteaḥ*, Leipzig 1867; reprinted Warsaw 1923 and later
 language: Hebrew
-status: started
+status: done
 reader: https://openseforim.org/frankel-darkhe/
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue

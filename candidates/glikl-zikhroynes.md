@@ -4,7 +4,7 @@ title_he: זכרונות מרת גליקל האמיל
 author: Glikl bas Leyb of Hameln (1646–1724)
 published: ed. David Kaufmann, Frankfurt am Main 1896 (Western Yiddish in Hebrew letters, Hebrew and German introduction)
 language: Western Yiddish (Hebrew script)
-status: started
+status: done
 reader: https://openseforim.org/glikl/
 added: 29-Nov-2026
 checked: 29-Nov-2026: Project Zikaron item pages and an archive.org search

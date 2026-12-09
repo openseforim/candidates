@@ -19,8 +19,8 @@ Each file in `candidates/` starts with a header of `key: value` lines between `-
 | `title` | Author, *Title* (book titles between asterisks, shown in italics) |
 | `title_he` | Hebrew title, if any |
 | `author`, `published`, `language` | Author with dates; editions and places; languages and scripts in the text |
-| `status` | `proposed` (not checked yet), `researched` (scans and existing work checked), `started` (now a reader), `set-aside` (with a `reason`) |
-| `reader` | The reader's URL, when `status: started` |
+| `status` | `proposed` (not checked yet), `researched` (scans and existing work checked), `started` (now a reader, in progress), `done` (a reader, complete in its planned extent; the status line of the reader gives the extent), `set-aside` (with a `reason`) |
+| `reader` | The reader's URL, when `status: started` or `done` |
 | `added`, `checked` | Dates as DD-Mon-YYYY; `checked` says what was checked |
 | `why` | Why the work is useful, in one or two sentences |
 | `scans` | Where the page scans are (links) |

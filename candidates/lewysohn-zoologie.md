@@ -3,7 +3,7 @@ title: Ludwig Lewysohn, *Die Zoologie des Talmuds*
 author: Ludwig Lewysohn
 published: Frankfurt a. M.: Baer, 1858
 language: German, with Hebrew and Aramaic
-status: started
+status: done
 reader: https://openseforim.org/lewysohn/
 added: 31-Oct-2026
 checked: 31-Oct-2026
