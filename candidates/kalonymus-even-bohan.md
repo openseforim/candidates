@@ -13,6 +13,6 @@ scans: [archive.org](https://archive.org/details/EvenBohanKalonymusbenKalonymusb
 existing: No complete English translation found. English excerpts: "Admonitions to His Heart" in B. Halper, *Post-Biblical Hebrew Literature* (JPS 1921, public domain, [Gutenberg](https://gutenberg.org/ebooks/61386)); the "prayer to be a woman" (§13) on [Open Siddur](https://opensiddur.org/profile/kalonymus-b-kalonymus-ben-meir/?collab=468), translated by A. N. Varady and others (licence not stated on the profile page). German: Sulzbach 1705; W. Meisel, *Der Prüfstein* (Budapest 1878), both public domain. No Hebrew transcription found on Sefaria.
 ---
 
-**Scope.** About 110 small pages (Lemberg 1865). OCR is needed: from the Lemberg 1865 edition (clean 19th-century type), checked against Venice 1544. Habermann's critical text is the best text but is in copyright: use it only to check readings, not as the source.
+**Scope.** 105 small pages of text (Lemberg 1865) and a closing note. **State, 09-Dec-2026:** OCR of the whole book done (Kraken); pp. 1–23 (parts 1–4) proofread against the scan, translated and published; pp. 23–107 are left. The doubtful readings are not yet compared with Venice 1544. Habermann's critical text is the best text but is in copyright: use it only to check readings, not as the source.
 
 **Pairs with** Bedersi, *Beḥinat 'Olam*, and with Kalonymus's *Masekhet Purim*.
