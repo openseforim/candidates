@@ -17,7 +17,7 @@ Base text: Fürst 1840 (public domain everywhere). Use Libowitz 1929 only to che
 
 **Type** (NLI copy, checked 05-Dec-2026): Fürst's introduction (from p. III) is in square type; its footnotes, the chapter summaries (to p. XXXII) and Modena's text (pp. 1–97) are in Rashi script. Kraken has read Rashi script before (Sasportas, about one error per line), but only on good images.
 
-**Pilot and research, 09-Dec-2026.** A pilot reader exists on disk (`ari-nohem\`, not published): the author's preface
+**Pilot and research, 09-Dec-2026.** A pilot reader is published at <https://openseforim.org/ari-nohem/> (repository `openseforim/ari-nohem`): the author's preface
 (pp. XXI–XXII) and Chapter 1 (pp. 1–5), Hebrew checked against the NLI scan, with English. Modena's text is pp. 1–80
 (three parts: chs. 1–10, 11–23, 24–31); pp. 81–97 are the edition's notes "by an anonymous man". More scans of the
 1840 edition: SUB Hamburg (Public Domain Mark), two BSB copies, Google Books full view. English exists for chapter 29
