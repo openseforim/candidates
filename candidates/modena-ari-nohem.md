@@ -17,7 +17,9 @@ Base text: Fürst 1840 (public domain everywhere). Use Libowitz 1929 only to che
 
 **Type** (NLI copy, checked 05-Dec-2026): Fürst's introduction (from p. III) is in square type; its footnotes, the chapter summaries (to p. XXXII) and Modena's text (pp. 1–97) are in Rashi script. Kraken has read Rashi script before (Sasportas, about one error per line), but only on good images.
 
-**Part One, 09-Dec-2026.** Chapters 2–10 (pp. 5–26) were added on the same day, compared with the Jerusalem 1929 edition; Part One (the preface and Chapters 1–10) is complete. Next: Part Two, Chapters 11–23 (pp. 27–61).
+**Part Two, 10-Dec-2026.** Chapters 11–23 (pp. 27–61) are published: 13 parts, 285 rows, compared with the Jerusalem 1929 edition. Parts One and Two (the preface and Chapters 1–23) are complete. Next: Part Three, Chapters 24–31 and the closing of the letter (pp. 62–80).
+
+**Part One, 09-Dec-2026.** Chapters 2–10 (pp. 5–26) were added on the same day, compared with the Jerusalem 1929 edition; Part One (the preface and Chapters 1–10) is complete.
 
 **Pilot and research, 09-Dec-2026.** A pilot reader is published at <https://openseforim.org/ari-nohem/> (repository `openseforim/ari-nohem`): the author's preface
 (pp. XXI–XXII) and Chapter 1 (pp. 1–5), Hebrew checked against the NLI scan, with English. Modena's text is pp. 1–80
