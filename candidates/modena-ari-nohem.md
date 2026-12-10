@@ -17,6 +17,8 @@ Base text: Fürst 1840 (public domain everywhere). Use Libowitz 1929 only to che
 
 **Type** (NLI copy, checked 05-Dec-2026): Fürst's introduction (from p. III) is in square type; its footnotes, the chapter summaries (to p. XXXII) and Modena's text (pp. 1–97) are in Rashi script. Kraken has read Rashi script before (Sasportas, about one error per line), but only on good images.
 
+**The apparatus of the edition, 10-Dec-2026.** The rest of the 1840 book is published as parts 34–38 (503 rows): the editor's preface (Fürst, with his Hebrew version of Zunz and 27 printed footnotes, pp. III–XVI), the anonymous introduction (pp. XVII–XX), the key with the summaries of the chapters (pp. XXIII–XXXII), and the notes with their closing essay (pp. 81–97). The 13 keyed notes are linked to the rows of the text. The reader now has the whole edition: 38 parts, 1,196 rows.
+
 **Part Three, 10-Dec-2026.** Chapters 24–31 and the closing of the letter (pp. 62–80) are published: 9 parts, 184 rows. The author's text is complete (33 parts: the preface, 31 chapters, the closing). Not translated: the notes of the edition (pp. 81–97), Fürst's Hebrew introduction (pp. III–XX) and the chapter summaries (pp. XXIII–XXXII).
 
 **Part Two, 10-Dec-2026.** Chapters 11–23 (pp. 27–61) are published: 13 parts, 285 rows, compared with the Jerusalem 1929 edition.
