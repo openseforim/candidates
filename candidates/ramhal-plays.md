@@ -5,6 +5,7 @@ author: Moshe Ḥayyim Luzzatto (Ramḥal, 1707–1746)
 published: *Ma'aseh Shimshon* (written c. 1724), first printed by S. Ginzburg, Tel Aviv 1927 (to check); *Migdal Oz* or *Tummat Yesharim* (written c. 1727), ed. M. Letteris with notes by S. D. Luzzatto and prolegomena by F. Delitzsch, Leipzig 1837, and many later printings; *La-Yesharim Tehillah*, Amsterdam 1743, reprinted often in the 19th century; all three in S. Ginzburg's edition of the dramatic works (Tel Aviv: Dvir, 1927)
 language: Hebrew (verse)
 status: started
+stage: *Ma'aseh Shimshon* and *Migdal Oz* complete; *La-Yesharim Tehillah* not started
 reader: https://openseforim.org/maaseh-shimshon/
 added: 27-Nov-2026
 checked: 27-Nov-2026: the Online Books Page list of HathiTrust records and the Jewish Encyclopedia article; the HathiTrust records, archive.org, HebrewBooks, Project Ben-Yehuda and Sefaria not opened yet (archive.org and HathiTrust were not reachable from the automated check)

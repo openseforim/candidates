@@ -4,7 +4,7 @@ title_he: מבוא הירושלמי
 author: Zacharias Frankel (1801–1875)
 published: Breslau 1870; reprinted Berlin 1923 and Jerusalem 1967
 language: Hebrew
-status: started
+status: done
 reader: https://openseforim.org/frankel-mevo/
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue

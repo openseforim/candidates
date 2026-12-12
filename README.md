@@ -20,6 +20,8 @@ Each file in `candidates/` starts with a header of `key: value` lines between `-
 | `title_he` | Hebrew title, if any |
 | `author`, `published`, `language` | Author with dates; editions and places; languages and scripts in the text |
 | `status` | `proposed` (not checked yet), `researched` (scans and existing work checked), `started` (now a reader, in progress), `done` (a reader, complete in its planned extent; the status line of the reader gives the extent), `set-aside` (with a `reason`) |
+| `queue` | A number: the place of the work in the queue of what comes next (1 = first). The page shows these works in their own section, in this order, until the work is `started` |
+| `stage` | One short line on where the work stands (scan on disk, OCR done, paused). For a reader with no `stage`, the page shows the extent from the reader's own status line |
 | `reader` | The reader's URL, when `status: started` or `done` |
 | `added`, `checked` | Dates as DD-Mon-YYYY; `checked` says what was checked |
 | `why` | Why the work is useful, in one or two sentences |

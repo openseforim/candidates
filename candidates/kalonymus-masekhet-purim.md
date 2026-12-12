@@ -5,6 +5,8 @@ author: Kalonymus ben Kalonymus ben Meir, "Maestro Calo" (1286 – after 1328), 
 published: Pesaro, about 1513 (Soncino), with Levi ben Gershom's Purim parody; Venice 1552; many later editions
 language: Hebrew and Aramaic (a parody of a Talmud tractate)
 status: researched
+queue: 4
+stage: Scan on disk (Vienna 1871, 52 pp.); Kraken OCR on Kaggle is next
 added: 4-Dec-2026
 checked: 4-Dec-2026: National Library of Israel catalogue (Pesaro edition, digitized), archive.org, Sefaria (no text), the Jewish Encyclopedia and Wikipedia articles; 6-Dec-2026: HebrewBooks (Vienna 1871 edition found); Project Ben-Yehuda and other later editions not checked
 why: The classic Purim parody: a mock tractate in the style of the Mishnah and Gemara that sends up rabbinic argument and its own readers, and the model for a long line of Purim Torah.

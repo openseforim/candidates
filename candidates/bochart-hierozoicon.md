@@ -4,6 +4,7 @@ author: Samuel Bochart
 published: London 1663; Leipzig 1793–96, ed. E. F. C. Rosenmüller
 language: Latin, with Greek, Hebrew, Aramaic, Syriac and Arabic
 status: started
+stage: Paused: 864 pp. translated; about 1,900 pp. left
 reader: https://openseforim.org/bochart/
 added: 01-Nov-2026
 checked: 01-Nov-2026

@@ -4,7 +4,9 @@ title_he: מטפחת ספרים
 author: Jacob Emden (Ya'avetz, 1697–1776)
 published: written c. 1733–1767; Altona 1768 (first edition, 50 leaves; Sefaria gives 1767)
 language: Hebrew
-status: proposed
+status: researched
+queue: 7
+stage: Digital text (Sefaria); not checked against the 1768 scan
 added: 10-Dec-2026
 checked: 10-Dec-2026: Sefaria (index record, versions, licences and how much of each language is there)
 why: Emden's critique of the *Zohar*: when it was written and by whom, with a list of passages he held to be late. The sequel to Modena's *Ari Nohem* (now a reader) and a natural companion to the Emden reader.

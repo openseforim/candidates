@@ -5,6 +5,8 @@ author: Jacob Sasportas (c. 1610–1698)
 published: written from 1665; abridged as *Kitzur Tzitzat Novel Tzvi*, Amsterdam 1737; Altona 1757 (Emden); Odessa 1867; complete ed. I. Tishby, Jerusalem: Bialik Institute 1954
 language: Hebrew
 status: researched
+queue: 5
+stage: Kraken OCR done (Odessa 1867, 110 pp.); not proofread
 added: 26-Nov-2026
 checked: 26-Nov-2026: web search for editions and translations, archive.org
 why: The record kept by the leading opponent of Shabbetai Tzvi as the movement swept Europe in 1665–66: letters and reports from Smyrna, Gaza, Amsterdam, Hamburg and Italy, with his replies. A primary source for the Sabbatean crisis, and the model for Emden's later campaigns.
