@@ -5,7 +5,7 @@ published: Leipzig 1837
 language: German, with Hebrew
 status: researched
 queue: 1
-stage: Scan on disk; Kraken OCR test, then the Kaggle batch
+stage: Packed for Kaggle (batch 8, 134 pp.); test: German good, Hebrew words need a second pass
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue
 why: A short history of Jewish personal names from the Bible to the 19th century, written against a Prussian plan to forbid Jews to use Christian names. A classic of onomastics, still cited, and short enough to finish quickly.

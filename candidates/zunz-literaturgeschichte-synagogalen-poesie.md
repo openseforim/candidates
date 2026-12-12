@@ -5,7 +5,7 @@ published: Berlin 1865; *Nachtrag*, Berlin 1867
 language: German, with Hebrew
 status: researched
 queue: 3
-stage: Scan on disk; Kraken OCR test, then the Kaggle batch
+stage: Packed for Kaggle (batch 8, 678 pp.); test: Kraken gives a draft only on the mixed lines
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue
 why: The catalogue of the payyetanim: hundreds of liturgical poets, with their poems, dates and places. Still the standard reference behind Davidson's *Thesaurus* and every modern edition of piyyut, and never translated.

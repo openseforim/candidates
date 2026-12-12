@@ -1,12 +1,10 @@
 ---
-title: Moshe Ḥayyim Luzzatto (Ramḥal), the plays: *Ma'aseh Shimshon*, *Migdal Oz*, *La-Yesharim Tehillah*
-title_he: מעשה שמשון · מגדל עוז · לישרים תהלה
+title: Moshe Ḥayyim Luzzatto (Ramḥal), *La-Yesharim Tehillah*
+title_he: לישרים תהלה
 author: Moshe Ḥayyim Luzzatto (Ramḥal, 1707–1746)
 published: *Ma'aseh Shimshon* (written c. 1724), first printed by S. Ginzburg, Tel Aviv 1927 (to check); *Migdal Oz* or *Tummat Yesharim* (written c. 1727), ed. M. Letteris with notes by S. D. Luzzatto and prolegomena by F. Delitzsch, Leipzig 1837, and many later printings; *La-Yesharim Tehillah*, Amsterdam 1743, reprinted often in the 19th century; all three in S. Ginzburg's edition of the dramatic works (Tel Aviv: Dvir, 1927)
 language: Hebrew (verse)
-status: started
-stage: *Ma'aseh Shimshon* and *Migdal Oz* complete; *La-Yesharim Tehillah* not started
-reader: https://openseforim.org/maaseh-shimshon/
+status: proposed
 added: 27-Nov-2026
 checked: 27-Nov-2026: the Online Books Page list of HathiTrust records and the Jewish Encyclopedia article; the HathiTrust records, archive.org, HebrewBooks, Project Ben-Yehuda and Sefaria not opened yet (archive.org and HathiTrust were not reachable from the automated check)
 why: The three Hebrew plays of the author of *Mesillat Yesharim*: a youthful biblical drama on Samson, and two allegorical pastoral dramas written for weddings, in which characters such as Truth, Reason and Folly contend. Founding works of modern Hebrew drama and verse, admired by the Haskalah writers; short enough for a first full reader.
@@ -25,3 +23,5 @@ One candidate for the three plays, since each is short. A first reader could be 
 **10-Dec-2026, *Ma'aseh Shimshon* complete:** parts 2–6 (Act 1 scenes 5–15, Acts 2 and 3; 928 verse lines, Ginzburg's notes 15–62) translated by four Claude subagents (Opus) from `BRIEF.md` of the reader's repo; each compared its Hebrew with the scan (18 more typing faults corrected, all 46 page starts recorded) and checked every Bible reference against the Tanakh on disk. Open: the note numbers from 18 on are one higher than in the print (the typed text counts a Ben-Yehuda team note as 17); one note of Ginzburg (his 62) is missing from the typed text; the play is not yet located in the Frankfurt manuscript PDF. *Migdal Oz* and *La-Yesharim Tehillah* are not started.
 
 **11-Dec-2026, *Migdal Oz* complete:** reader live at <https://openseforim.org/migdal-oz/> (repo `openseforim/migdal-oz`): 17 parts, 4 acts, 22 scenes, 2,829 rows of verse, 311 notes of the edition in Hebrew and English; part 1 by Claude in the session, parts 2–17 by 16 Claude subagents (Opus) from `BRIEF.md`; every Bible reference checked against the Tanakh on disk. Source survey (`RESEARCH.md`) and background page written the same day. The typed text is Project Ben-Yehuda 8443; by their content its notes are those of S. Ginzburg's edition (Tel Aviv: Dvir, 1927; HathiTrust `uc1.$b387192`, full view in the US only), with additions of the Dvir editorial board. Scans: Leipzig 1837 in full view at HathiTrust `uc1.a0001232776` and `nyp.33433020371807`; HebrewBooks 44071 is Königsberg 1860, and 44072 is Lemberg 1862 (catalogued there as Königsberg). Open: the text is not yet compared with a scan (no page numbers); the JTS manuscript has no shelfmark yet; no translation into any language was found. *La-Yesharim Tehillah* is not started.
+
+12-Dec-2026: *Ma'aseh Shimshon* and *Migdal Oz* are complete readers and have their own files (`ramhal-maaseh-shimshon.md`, `ramhal-migdal-oz.md`). This file is now for *La-Yesharim Tehillah* only; the lines above still name the scans and editions of all three plays.
