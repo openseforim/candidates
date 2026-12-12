@@ -4,7 +4,7 @@ title_he: מגיד מישרים
 author: Joseph Karo (1488–1575), Safed
 published: written c. 1545–1575; Lublin 1646 (first edition); Amsterdam 1707 (52 leaves); Vilna 1875 (116 pp.)
 language: Hebrew, with Aramaic
-status: started
+status: done
 reader: https://openseforim.org/maggid-meisharim/
 added: 10-Dec-2026
 checked: 10-Dec-2026: Sefaria (index record, versions, licences and how much of each language is there), the Torat Emet copy that Sefaria names as its source, archive.org and Open Library records
