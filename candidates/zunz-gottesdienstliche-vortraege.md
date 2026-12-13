@@ -4,7 +4,7 @@ author: Leopold Zunz (1794–1886)
 published: Berlin 1832; 2nd ed. by N. Brüll, Frankfurt am Main 1892
 language: German, with Hebrew and Aramaic quotations
 status: researched
-queue: 2
+queue: 1
 stage: OCR done (Kaggle batch 8, 546 page files, ed. 1892): German good; next: second pass for the Hebrew words
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue
