@@ -3,9 +3,9 @@ title: Leopold Zunz, *Namen der Juden*
 author: Leopold Zunz (1794–1886)
 published: Leipzig 1837
 language: German, with Hebrew
-status: started
+status: done
 reader: https://openseforim.org/zunz-namen/
-stage: Reader started 13-Dec-2026: 3 parts (the foreword and pp. 1–21 of 125)
+stage: Complete 13-Dec-2026: 13 parts, the whole book (pp. 1–125)
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue
 why: A short history of Jewish personal names from the Bible to the 19th century, written against a Prussian plan to forbid Jews to use Christian names. A classic of onomastics, still cited, and short enough to finish quickly.
