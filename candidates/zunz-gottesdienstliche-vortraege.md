@@ -5,7 +5,7 @@ published: Berlin 1832; 2nd ed. by N. Brüll, Frankfurt am Main 1892
 language: German, with Hebrew and Aramaic quotations
 status: researched
 queue: 2
-stage: Packed for Kaggle (batch 8, 531 pp., ed. 1892); test: German good, Hebrew words need a second pass
+stage: OCR done (Kaggle batch 8, 546 page files, ed. 1892): German good; next: second pass for the Hebrew words
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue
 why: The founding work of the Wissenschaft des Judentums: the first historical account of the midrash and the synagogue sermon, from the Bible to Zunz's own day. Still the starting point for the dating and history of the midrashic collections, and never translated into English.
