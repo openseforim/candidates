@@ -5,6 +5,8 @@ author: Solomon Judah Leib Rapoport (Shir, 1790–1867)
 published: first in the annual *Bikkure ha-Ittim*, vols. 9–12 (Vienna 1828–31); collected as *Yeri'ot Shelomoh* (Warsaw 1904) and as *Toladot*, 2 parts (Warsaw: Ha-Tsefirah, 1913)
 language: Hebrew
 status: researched
+queue: 8
+stage: Scans found (Warsaw 1913); no OCR yet
 added: 13-Dec-2026
 checked: 13-Dec-2026: the HathiTrust catalogue file of 01-Nov-2026, archive.org (search, metadata and a sample of the text layer), HebrewBooks (search), Sefaria (name search), the Project Ben-Yehuda catalogue and the Hebrew Wikisource inventory of 08-Dec-2026; one web search for translations. Dicta and Bar-Ilan not checked.
 why: The six studies that started the critical history of the Geonim and the early medieval rabbis: Saadia Gaon, Nathan of Rome (the author of the *Arukh*), Hai Gaon, Eleazar ha-Kallir, Rabbenu Ḥananel and Rabbenu Nissim, each with long notes. With Zunz's *Gottesdienstliche Vorträge* they are the start of Wissenschaft des Judentums in Hebrew, and Weiss, Frankel and Graetz build on them.
