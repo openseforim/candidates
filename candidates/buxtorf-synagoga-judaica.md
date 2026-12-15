@@ -2,7 +2,7 @@
 title: Johannes Buxtorf the Elder, *Synagoga Judaica* (*Juden Schul*)
 author: Johannes Buxtorf the Elder (1564–1629), professor of Hebrew at Basel
 published: German, Basel (Sebastian Henricpetri) 1603; German, Basel 1643; Latin tr. Hermann Germberg, Hanau 1604 (reprinted 1614, 1624); Latin, enlarged by Buxtorf the Younger, Basel 1641, 1661, 1680, 1712; German, 1729 and 1738
-language: Early modern German (Fraktur), with Hebrew terms in transliteration (Hebrew type not checked); Latin in the later editions
+language: German (early modern, in Fraktur), with Hebrew terms in transliteration (Hebrew type not checked); Latin in the later editions
 status: researched
 added: 15-Dec-2026
 checked: 15-Dec-2026: archive.org (metadata and OCR of the 1603 copies, the Latin editions and the *Lexicon*), EEBO-TCP record of the 1657 English, Corré's old pages (404, no Wayback copy); e-rara, Google Books and the Halle copy from search results only (e-rara blocked from here)
