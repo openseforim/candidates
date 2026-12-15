@@ -16,4 +16,4 @@ For translation: the Ben-Yehuda text is a proofread transcription, so a reader c
 
 Rights: Klein died in 1940, so the text is public domain in the EU and in Israel. In the US, a 1937 foreign book is public domain unless its copyright was restored in 1996; under the 1911 British Act then in force in Israel (life + 50 years) its term had ended in 1990, so it was not restored (to confirm). Ben-Yehuda lists it as public domain.
 
-Related: Klein's *Eretz ha-Galil* ([klein-eretz-ha-galil](klein-eretz-ha-galil.md)) and *Eretz Yehudah* (1939). Suggested by Ezra 15-Dec-2026.
+Related: Klein's *Eretz ha-Galil* ([klein-eretz-ha-galil](https://github.com/openseforim/candidates/blob/main/candidates/klein-eretz-ha-galil.md)) and *Eretz Yehudah* (1939). Suggested by Ezra 15-Dec-2026.
