@@ -20,8 +20,8 @@ Each file in `candidates/` starts with a header of `key: value` lines between `-
 | `title_he` | Hebrew title, if any |
 | `author`, `published`, `language` | Author with dates; editions and places; languages and scripts in the text |
 | `status` | `proposed` (not checked yet), `researched` (scans and existing work checked), `started` (now a reader, in progress), `done` (a reader, complete in its planned extent; the status line of the reader gives the extent), `set-aside` (with a `reason`) |
-| `queue` | A number: the place of the work in the queue of what comes next (1 = first). The page shows these works in their own section, in this order, until the work is `started` |
-| `stage` | One short line on where the work stands (scan on disk, OCR done, paused). For a reader with no `stage`, the page shows the extent from the reader's own status line |
+| `queue` | A number: the place of the work in the queue of what comes next (1 = first, no gap). The page shows these works in their own section, in this order. Delete the line when the work is `started` |
+| `stage` | One short line on where the work stands (scan on disk, OCR done, paused). For a reader, leave it out: the page then shows the extent from the reader's own status line, which cannot go out of date. Give a reader a `stage` only to say something that the status line does not (paused; a part of the work that is not started) |
 | `reader` | The reader's URL, when `status: started` or `done` |
 | `added`, `checked` | Dates as DD-Mon-YYYY; `checked` says what was checked |
 | `why` | Why the work is useful, in one or two sentences |
@@ -29,7 +29,23 @@ Each file in `candidates/` starts with a header of `key: value` lines between `-
 | `existing` | Existing transcriptions and translations (links) |
 | `reason` | Why a work is set aside |
 
-Text in the header and notes can use `*italics*`, `**bold**` and `[links](https://...)`.
+Text in the header and notes can use `*italics*`, `**bold**` and `[links](https://...)`. Each header value is one
+line. In the notes, a block of lines that each start with `|` is shown as a table (the first line has the heads).
+
+## Check and publish
+
+- **Check:** `py -3.13 tools/check.py` (add `--roadmap` to compare with the roadmap, issue 1). It reports a file that
+  the page cannot show correctly (a missing key, an unknown status, a date not as DD-Mon-YYYY, a queue number used
+  twice) as an error, and a status that differs from the reader's status line on the site (`works.json`) or from the
+  roadmap as a warning. GitHub runs the same check on each push and pull request (workflow `check`).
+- **Publish:** the page is rebuilt from these files each day by the workflow
+  [`next`](https://github.com/openseforim/openseforim.github.io/actions/workflows/next.yml) of the site repository;
+  start that workflow by hand to publish at once. A local build of the site (`py -3.13 build.py --next` in the site
+  clone) does the same.
+- **The list as data:** [openseforim.org/next/candidates.json](https://openseforim.org/next/candidates.json) has the
+  header keys and notes of every file.
+- **When a reader changes state** (started, a new part, complete): change `status` here, and the row of the
+  [roadmap](https://github.com/openseforim/candidates/issues/1). The extent comes from the reader's `work.json`.
 
 ## Before work starts on any of these
 

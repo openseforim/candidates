@@ -5,7 +5,6 @@ published: Leipzig 1837
 language: German, with Hebrew
 status: done
 reader: https://openseforim.org/zunz-namen/
-stage: Complete 13-Dec-2026: 13 parts, the whole book (pp. 1–125)
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue
 why: A short history of Jewish personal names from the Bible to the 19th century, written against a Prussian plan to forbid Jews to use Christian names. A classic of onomastics, still cited, and short enough to finish quickly.

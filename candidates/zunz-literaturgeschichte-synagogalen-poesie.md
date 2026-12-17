@@ -4,7 +4,7 @@ author: Leopold Zunz (1794–1886)
 published: Berlin 1865; *Nachtrag*, Berlin 1867
 language: German, with Hebrew
 status: researched
-queue: 2
+queue: 1
 stage: OCR done (Kaggle batch 8, 690 page files): German good, a draft only on the mixed lines; next: second pass for the Hebrew
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue

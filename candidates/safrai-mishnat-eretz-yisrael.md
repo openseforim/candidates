@@ -6,8 +6,8 @@ published: Hebrew, in volumes by order and tractate, 2008– : Zeraim (Tel Aviv 
 language: Hebrew (modern commentary on the Mishnah)
 status: done
 reader: https://openseforim.org/mishnat-eretz-yisrael/
-added: 4-Dec-2026
-checked: 4-Dec-2026: the licence field of each Hebrew version file in Sefaria's public export (gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/), and the English versions there; the printed volumes and the publishers' terms not checked
+added: 04-Dec-2026
+checked: 04-Dec-2026: the licence field of each Hebrew version file in Sefaria's public export (gs://sefaria-export/json/Mishnah/Modern Commentary on Mishnah/Mishnat Eretz Yisrael/), and the English versions there; the printed volumes and the publishers' terms not checked
 why: A modern running commentary on the Mishnah that reads each law against the realia, history and archaeology of the land of Israel in the tannaitic period, with Talmudic parallels and the scholarly literature. Untranslated in English, and much of it already under an open licence.
 scans: None needed: a born-digital Hebrew text is on [Sefaria](https://www.sefaria.org/texts/Mishnah/Modern%20Commentary%20on%20Mishnah) and in its public export.
 existing: Hebrew on Sefaria, 64 version files. **CC BY** (27 files): Zeraim (all tractates but one), most of Moed, Nashim, Niddah, Tamid–Middot and the Preface. **CC BY-NC**: Avot (Jerusalem 2013). **No licence given** (36 files): the Kvutsat Yavne 2020–21 volumes (most of Kodashim and Tohorot), the Herzog–Tevunot 2022 volume, 4 Moed files and 1 Zeraim file. English: only fragments, Sefaria community translations (CC0) of a few hundred words each for 9 tractates, against 100,000–230,000 Hebrew words per tractate; in effect untranslated.

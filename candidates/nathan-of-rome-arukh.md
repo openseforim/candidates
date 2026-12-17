@@ -6,7 +6,6 @@ published: Finished 1101. First print Rome, c. 1469–77; Pesaro 1517; Venice (B
 language: Hebrew and Aramaic, with Greek, Latin, Persian and Arabic loanwords and Old Italian glosses; Kohut's notes in Hebrew, with words in Greek, Latin and Persian
 status: started
 reader: https://openseforim.org/arukh/
-stage: Pilot live: the letter Vav (Kohut vol. 3, pp. 253–261), with sentence view and background page
 added: 15-Dec-2026
 checked: 15-Dec-2026: pilot made (letter Vav), all nine HebrewBooks volumes of Kohut identified (see the reader's RESEARCH.md); Sefaria's text (local copy of the export), archive.org (metadata of the Kohut items opened), Hebrew Wikisource, the jewishbooks.org.il list of editions; HebrewBooks ids from search results only; the NLI record of Sefaria's source, HathiTrust and Sefaria's licence page did not open from here
 why: The first great dictionary of the Talmud and Midrash, and a source in its own right: Nathan quotes the Geonim, Rabbenu Hananel and readings of the Talmud that are now lost. The site already has Rapoport's biography of Nathan (*Toladot*), whose links go to Sefaria's *Arukh*. No translation exists in any language.
