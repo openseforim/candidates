@@ -7,7 +7,7 @@ language: Hebrew
 status: started
 reader: https://openseforim.org/tzitzat-novel-tzvi/
 queue: 4
-stage: Pilot live (Parts 1–2: Emden's introduction, Meldola's preface, and 1665–66 opening summary, pp. 1b–3b); next: letters from p011+1
+stage: Parts 1–7 live (leaves 1b–13a, Sentences view across all 7 parts, Emden marginal notes, 17-entry Letters index); next: Vision of Abraham from p030+3
 added: 26-Nov-2026
 checked: 26-Nov-2026: web search for editions and translations, archive.org. 16-Dec-2026: full source survey (RESEARCH.md; 1737 Amsterdam / 1757 Altona / 1867 Odessa / 1954 Tishby editions; HebrewBooks 42457, 21275, 661 and HathiTrust 100412800 noted for stamp check; no full text on Ben-Yehuda, Sefaria, Wikisource, or Daat; no full translation; Dweck 2019 & Scholem 1973 partial; Gross 1983 Sinai 93 read on Daat)
 why: The record kept by the leading opponent of Shabbetai Tzvi as the movement swept Europe in 1665–66: letters and reports from Smyrna, Gaza, Amsterdam, Hamburg and Italy, with his replies. A primary source for the Sabbatean crisis, and the model for Emden's later campaigns.
