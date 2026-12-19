@@ -5,7 +5,7 @@ published: *Jahrbücher für Jüdische Geschichte und Literatur* 2 (Frankfurt am
 language: German (Antiqua type), with Hebrew quotations
 status: researched
 queue: 3
-stage: Scan on disk (123 pp.); Kraken OCR done (Kaggle batch 10, 19-Dec-2026; text in openseforim-scans\kaggle\merged); Hebrew words in German lines need a second pass
+stage: Scan on disk (123 pp.); Kraken OCR done (Kaggle batch 10, 19-Dec-2026; text in openseforim-scans\kaggle\merged); Hebrew second pass done (Kraken, Kaggle, 19-Dec-2026; text in openseforim-scans\kaggle\merged-heb); proofreading needed
 added: 05-Dec-2026
 checked: 05-Dec-2026: the UB Frankfurt scan of the whole volume and Uziel Fuchs's introduction to the Hebrew translation (both read on disk); the Hebrew translation itself and its appendices not opened; no complete English translation found by an outside model's search (not checked further)
 why: The first large study of how the Babylonian Talmud passed from oral teaching to a written text, by the Saboraim and the Geonim. Brüll argues that Ravina II (R. Abina, d. 499) wrote the debates down so that they read like a live academy session; later scholarship (Rosenthal, Friedman) favours a long period of oral transmission. Still cited (B. M. Lewin, J. N. Epstein; Weiss, *Dor Dor ve-Dorshav* vols. 3–4).
