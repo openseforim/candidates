@@ -6,7 +6,7 @@ published: Pesaro, about 1513 (Soncino), with Levi ben Gershom's Purim parody; V
 language: Hebrew and Aramaic (a parody of a Talmud tractate)
 status: researched
 queue: 2
-stage: Scan on disk (Vienna 1871, 52 pp.); local OCR sample good (19-Dec-2026); Kraken OCR packed in Kaggle batch 10
+stage: Scan on disk (Vienna 1871, 52 pp.); Kraken OCR done (Kaggle batch 10, 19-Dec-2026; text in openseforim-scans\kaggle\merged)
 added: 04-Dec-2026
 checked: 04-Dec-2026: National Library of Israel catalogue (Pesaro edition, digitized), archive.org, Sefaria (no text), the Jewish Encyclopedia and Wikipedia articles; 6-Dec-2026: HebrewBooks (Vienna 1871 edition found); Project Ben-Yehuda and other later editions not checked
 why: The classic Purim parody: a mock tractate in the style of the Mishnah and Gemara that sends up rabbinic argument and its own readers, and the model for a long line of Purim Torah.

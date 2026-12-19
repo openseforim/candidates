@@ -4,7 +4,7 @@ author: Heinrich Graetz (1817–1891)
 published: Krotoschin 1846
 language: German, with Hebrew and Greek
 status: researched
-stage: Scan on disk; local OCR sample good (19-Dec-2026); Kraken OCR packed in Kaggle batch 10; Hebrew words in German lines need a second pass
+stage: Scan on disk; Kraken OCR done (Kaggle batch 10, 19-Dec-2026; text in openseforim-scans\kaggle\merged); Hebrew words in German lines need a second pass
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue
 why: Graetz's first book: it reads the talmudic stories of Elisha ben Abuyah and the four who entered *pardes* as encounters with Gnosticism. The start of a debate on rabbinic heresy that Scholem and later scholars took up, and short.

@@ -4,7 +4,7 @@ author: Heinrich Graetz (1817–1891)
 published: Breslau 1868 (Jahresbericht des jüdisch-theologischen Seminars)
 language: German, with Hebrew
 status: researched
-stage: Scan on disk; local OCR sample good (19-Dec-2026); Kraken OCR packed in Kaggle batch 10; Hebrew words in German lines need a second pass
+stage: Scan on disk; Kraken OCR done (Kaggle batch 10, 19-Dec-2026; text in openseforim-scans\kaggle\merged); Hebrew words in German lines need a second pass
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource (de, he), the Frankfurt and Potsdam digital collections and the Project Ben-Yehuda catalogue
 why: The first scholarly history of Jacob Frank and his sect, from the Sabbatean background to the mass baptism of 1759, with documents. Close to the Emden reader: Emden was a main source and actor in the story.
