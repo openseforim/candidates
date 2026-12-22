@@ -4,7 +4,7 @@ title_he: ציצת נובל צבי
 author: Jacob Sasportas (c. 1610–1698)
 published: written from 1665; abridged as *Kitzur Tzitzat Novel Tzvi*, Amsterdam 1737; Altona 1757 (Emden); Odessa 1867; complete ed. I. Tishby, Jerusalem: Bialik Institute 1954
 language: Hebrew
-status: started
+status: done
 reader: https://openseforim.org/tzitzat-novel-tzvi/
 added: 26-Nov-2026
 checked: 26-Nov-2026: web search for editions and translations, archive.org. 16-Dec-2026: full source survey (RESEARCH.md; 1737 Amsterdam / 1757 Altona / 1867 Odessa / 1954 Tishby editions; HebrewBooks 42457, 21275, 661 and HathiTrust 100412800 noted for stamp check; no full text on Ben-Yehuda, Sefaria, Wikisource, or Daat; no full translation; Dweck 2019 & Scholem 1973 partial; Gross 1983 Sinai 93 read on Daat)
