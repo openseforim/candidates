@@ -6,9 +6,9 @@ published: Jerusalem: Mosad Bialik for the Jewish Agency, 1937 (תרצ"ז)
 language: Hebrew, with Latin-script titles and some Greek
 status: proposed
 added: 15-Dec-2026
-checked: 15-Dec-2026: the Project Ben-Yehuda page and its plain-text dump (complete, about 29,500 words with the notes); two web searches for an English translation. Scans (archive.org, HathiTrust, HebrewBooks) not checked: archive.org is not reachable from the automated check.
-why: A short history of the study of the geography of the Land of Israel, from the Bible, Josephus, Eusebius' *Onomasticon* and the Mishnah's identifications, through Estori ha-Parḥi, Reland, Lewysohn and Joseph Schwarz, to Robinson, the Palestine Exploration Fund, Luncz and the new methods of the 1930s, with an appendix on old maps of the Land. By the founder of the historical geography of the Land at the Hebrew University; a guide to sources several other candidates (*Kaftor va-Feraḥ*, Neubauer, Lewysohn) belong to.
-scans: To find. HathiTrust and archive.org not checked yet.
+checked: 15-Dec-2026: the Project Ben-Yehuda page and its plain-text dump (complete, about 29,500 words with the notes); two web searches for an English translation. 23-Dec-2026: archive.org searched by title and author, in Hebrew and Latin letters: no scan. HathiTrust and HebrewBooks refuse automated access: a search by hand is still needed.
+why: A short history of the study of the geography of the Land of Israel, from the Bible, Josephus, Eusebius' *Onomasticon* and the Mishnah's identifications, through Estori ha-Parḥi, Reland, Lewysohn and Joseph Schwarz, to Robinson, the Palestine Exploration Fund, Luncz and the new methods of the 1930s, with an appendix on old maps of the Land. By the founder of the historical geography of the Land at the Hebrew University; a guide to the literature that two of our works belong to (*Kaftor va-Feraḥ* and Neubauer's *Géographie du Talmud*).
+scans: To find. Not on archive.org (searched 23-Dec-2026); HathiTrust and HebrewBooks to be searched by hand.
 existing: Full Hebrew text on [Project Ben-Yehuda, work 62609](https://benyehuda.org/read/62609) (plain text in the [public domain dump](https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt/p1251/m62609.txt)), with the notes. No English translation found (two web searches).
 ---
 

@@ -6,9 +6,9 @@ published: Jerusalem: Mosad ha-Rav Kook for the World Mizrachi, 1946 (תש"ו; s
 language: Hebrew, with some Greek and Latin
 status: proposed
 added: 15-Dec-2026
-checked: 15-Dec-2026: the Project Ben-Yehuda page and its plain-text dump (complete, about 80,000 words with the notes); English Wikipedia on Klein; one web search for an English translation. Scans not checked: archive.org is not reachable from the automated check.
+checked: 15-Dec-2026: the Project Ben-Yehuda page and its plain-text dump (complete, about 80,000 words with the notes); English Wikipedia on Klein; one web search for an English translation. 23-Dec-2026: archive.org searched by title and author, in Hebrew and Latin letters: no scan. HathiTrust and HebrewBooks refuse automated access: a search by hand is still needed.
 why: Klein's last book and the summary of his life's work on the Galilee: its Jewish history from the exile of the northern tribes through the Hasmoneans, Roman rule, the war with Rome, the rebuilding after the destruction and the Amoraic period, then its borders and districts, drawn mainly from the Talmud and midrash rather than from New Testament scholarship. Long notes ("Bi'urim u-Veirurim") for each chapter and an appendix on whether the Galilee supplied the Temple altar.
-scans: To find (HathiTrust, archive.org, HebrewBooks).
+scans: To find. Not on archive.org (searched 23-Dec-2026); HathiTrust and HebrewBooks to be searched by hand.
 existing: Full Hebrew text on [Project Ben-Yehuda, work 40601](https://benyehuda.org/read/40601) (plain text in the [public domain dump](https://raw.githubusercontent.com/projectbenyehuda/public_domain_dump/master/txt/p1251/m40601.txt)), with the editor's preface, a biography of Klein and the notes. No English translation found.
 ---
 
