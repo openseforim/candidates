@@ -2,7 +2,7 @@
 title: Louis Ginzberg, *Geonica*
 author: Louis Ginzberg (1873–1953)
 published: 2 vols., New York: Jewish Theological Seminary of America, 1909 (Texts and Studies, vols. 1–2). Vol. 1: *The Geonim and Their Halakic Writings*; vol. 2: *Genizah Studies*
-language: English; the responsa in vol. 2 in Hebrew, Aramaic and Judeo-Arabic
+language: English, with the responsa of vol. 2 in Hebrew, Aramaic and Judeo-Arabic
 status: researched
 added: 23-Dec-2026
 checked: 23-Dec-2026: the archive.org records, and the contents pages and samples of the machine text of both volumes; Sefaria's list of Hebrew texts (not there). Page images not opened
