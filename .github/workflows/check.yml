@@ -1,0 +1,21 @@
+# Check the candidate files on each push and pull request (tools/check.py): a file that the page builder cannot show
+# correctly fails the run; a status that differs from the reader's status line on the site is listed in the job
+# summary as a warning. The page openseforim.org/next/ is rebuilt from these files each day by the workflow "next" of
+# openseforim/openseforim.github.io (start it by hand there to publish a change at once).
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python tools/check.py --works https://openseforim.org/works.json --summary "$GITHUB_STEP_SUMMARY"
