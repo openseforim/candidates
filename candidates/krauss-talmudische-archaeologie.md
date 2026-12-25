@@ -5,6 +5,7 @@ author: Samuel Krauss
 published: 3 vols., Leipzig 1910–12
 language: German, with Hebrew and Aramaic
 status: researched
+queue: 2
 added: 31-Oct-2026
 checked: 31-Oct-2026 (translations); 29-Nov-2026: krauss-works transcription (owner's suggestion); 30-Nov-2026: krauss-works text checked against the scans (vol. I pp. 101–102 and the notes on p. 581); 1-Dec-2026: krauss-works 1.1.0 and 1.2.0 leave the Archäologie unchanged
 why: The standard handbook of rabbinic material culture: house, clothing, food, crafts, trade.

@@ -4,6 +4,7 @@ author: Samuel Krauss, with notes by Immanuel Löw
 published: 2 vols., Berlin 1898–99
 language: German, with Hebrew, Aramaic, Greek and Latin
 status: researched
+queue: 1
 added: 31-Oct-2026
 checked: 31-Oct-2026; 29-Nov-2026: krauss-works transcription (owner's suggestion); 30-Nov-2026: krauss-works part II checked against the scan (p. 289); 1-Dec-2026: krauss-works version 1.2.0 (owner's update)
 why: Continues the earlier translations of Krauss's transcription rules; Löw's notes link it to the Flora.

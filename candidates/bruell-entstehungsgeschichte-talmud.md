@@ -4,7 +4,7 @@ author: Nehemiah (Nahum) Brüll (1843–1891)
 published: *Jahrbücher für Jüdische Geschichte und Literatur* 2 (Frankfurt am Main, 1876), pp. 1–123
 language: German (Antiqua type), with Hebrew quotations
 status: researched
-queue: 3
+queue: 5
 stage: Scan on disk (123 pp.); Kraken OCR done (Kaggle batch 10, 19-Dec-2026; text in openseforim-scans\kaggle\merged); Hebrew second pass done (Kraken, Kaggle, 19-Dec-2026; text in openseforim-scans\kaggle\merged-heb); proofreading needed
 added: 05-Dec-2026
 checked: 05-Dec-2026: the UB Frankfurt scan of the whole volume and Uziel Fuchs's introduction to the Hebrew translation (both read on disk); the Hebrew translation itself and its appendices not opened; no complete English translation found by an outside model's search (not checked further)
