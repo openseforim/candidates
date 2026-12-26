@@ -4,7 +4,7 @@ title_he: מורה נבוכי הזמן
 author: Naḥman Krochmal (1785–1840)
 published: ed. L. Zunz, Lemberg: J. Schnayder, 1851; 2nd ed., with a life of the author by M. Letteris, Lemberg: M. Wolf, 1863; 3rd ed., corrected by E. I. Shapira and I. Alapin, Warsaw: Alapin, 1894; critical edition by S. Rawidowicz in *Kitve Rabbi Naḥman Krochmal*, Berlin: Ayanot, 1924 (his introduction and notes are protected outside the US until the end of 2027)
 language: Hebrew
-status: started
+status: done
 reader: https://openseforim.org/krochmal-moreh/
 added: 24-Nov-2026
 checked: 17-Dec-2026: title pages of the 1851 and 1894 scans read; the Daat PDFs, Google Books, Project Ben-Yehuda and Sefaria opened; HathiTrust rights read from its catalogue (the viewer was not opened). Earlier: 24-Nov-2026 archive.org and the Ben-Yehuda catalogue; 26-Nov-2026 Daat (owner's suggestion)

@@ -4,7 +4,7 @@ title_he: ספר הערוך
 author: Nathan ben Jehiel of Rome (c. 1035–1106)
 published: Finished 1101. First print Rome, c. 1469–77; Pesaro 1517; Venice (Bomberg) 1531–32; Venice 1553; Basel 1599; Amsterdam 1655 (first with Mussafia's *Musaf he-Arukh*); Prague 1819–35 (ed. M. I. Landau, with a German gloss); critical edition by Alexander Kohut, *Aruch Completum* (*Arukh ha-Shalem*), 8 vols., Vienna 1878–92 (base text Venice 1531, with 7 manuscripts and 7 early prints), and his supplement 1892
 language: Hebrew and Aramaic, with Greek, Latin, Persian and Arabic loanwords and Old Italian glosses; Kohut's notes in Hebrew, with words in Greek, Latin and Persian
-status: started
+status: done
 reader: https://openseforim.org/arukh/
 added: 15-Dec-2026
 checked: 15-Dec-2026: pilot made (letter Vav), all nine HebrewBooks volumes of Kohut identified (see the reader's RESEARCH.md); Sefaria's text (local copy of the export), archive.org (metadata of the Kohut items opened), Hebrew Wikisource, the jewishbooks.org.il list of editions; HebrewBooks ids from search results only; the NLI record of Sefaria's source, HathiTrust and Sefaria's licence page did not open from here

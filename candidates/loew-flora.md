@@ -3,8 +3,7 @@ title: Immanuel Löw, *Die Flora der Juden*
 author: Immanuel Löw (1854–1944)
 published: Vienna and Leipzig 1924–34, 4 vols. (I 1926–28; II 1924; III 1924; IV 1934)
 language: German, with Hebrew, Aramaic, Syriac, Arabic, Greek and Latin
-status: started
-stage: Sample pages translated; a full transcription now exists (Itkin 2026), so a full translation needs no OCR
+status: done
 reader: https://openseforim.org/loew/
 added: 19-Dec-2026
 checked: 19-Dec-2026: github.com/mitkin89/loew-flora-der-juden [opened: README, LICENSE, file tree; data files downloaded]; archive.org title search [no item]
