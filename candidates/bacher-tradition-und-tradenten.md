@@ -4,7 +4,7 @@ author: Wilhelm (Binyamin Ze'ev) Bacher (1850–1913)
 published: Leipzig 1914
 language: German, with Hebrew and Aramaic
 status: researched
-queue: 5
+queue: 7
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource and the Project Ben-Yehuda catalogue; 15-Dec-2026: the bacher-works transcription
 why: Bacher's last book: how teachings were handed on in the rabbinic academies, with a list of the chains of transmission (*X in the name of Y*). Basic for any study of attributions in the Talmud.

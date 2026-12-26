@@ -4,7 +4,7 @@ author: Wilhelm (Binyamin Ze'ev) Bacher (1850–1913)
 published: 2 parts, Leipzig 1899–1905 (part 1 *Die bibelexegetische Terminologie der Tannaiten*, part 2 the amoraim)
 language: German, with Hebrew and Aramaic
 status: researched
-queue: 6
+queue: 8
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource and the Project Ben-Yehuda catalogue; 15-Dec-2026: the bacher-works transcription
 why: A dictionary of the technical terms of rabbinic exegesis (*gezerah shavah*, *mashma'*, *talmud lomar* and hundreds more), with examples. Still the standard reference, and useful for every Talmud and midrash reader.
