@@ -5,7 +5,7 @@ author: Jacob Emden (Ya'avetz, 1697–1776)
 published: written c. 1733–1767; Altona 1768 (first edition, 50 leaves; Sefaria gives 1767)
 language: Hebrew
 status: researched
-queue: 6
+queue: 5
 stage: Digital text (Sefaria) and the 1768 scan on disk; not yet compared
 added: 10-Dec-2026
 checked: 10-Dec-2026: Sefaria (index record, versions, licences and how much of each language is there)
