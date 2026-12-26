@@ -4,7 +4,7 @@ author: Wilhelm (Binyamin Ze'ev) Bacher (1850–1913)
 published: Strassburg 1914 (also in the 37th annual report of the rabbinical seminary in Budapest); from the papers left by the author, edited by Ludwig Blau
 language: German, with Hebrew and Aramaic
 status: researched
-queue: 5
+queue: 4
 added: 26-Dec-2026
 checked: 26-Dec-2026: the scan (title page, 126 images) and the bacher-works transcription. Not searched yet: translations, other copies
 why: The aggadah that the sources give in the name of "the sages" (*rabbanan*), without a name: the controversies of the sages and their sayings. It completes Bacher's *Agada* volumes on the named tannaim and amoraim.

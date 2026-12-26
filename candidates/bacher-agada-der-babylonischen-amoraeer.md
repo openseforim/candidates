@@ -4,7 +4,7 @@ author: Wilhelm (Binyamin Ze'ev) Bacher (1850–1913)
 published: Budapest 1878; Strassburg 1878; supplement *Ergänzungen und Berichtigungen*, Frankfurt am Main 1913
 language: German, with Hebrew and Aramaic
 status: researched
-queue: 4
+queue: 3
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource and the Project Ben-Yehuda catalogue; 15-Dec-2026: the bacher-works transcription
 why: Bacher's first *Agada* volume: the aggadah of the Babylonian amoraim from Rav and Samuel to the end of the Talmud. Short, and the volume closest to the Bavli readers.

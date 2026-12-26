@@ -4,7 +4,7 @@ author: Wilhelm (Binyamin Ze'ev) Bacher (1850–1913)
 published: Strassburg 1902
 language: German, with Hebrew
 status: researched
-queue: 6
+queue: 5
 added: 26-Dec-2026
 checked: 26-Dec-2026: the scan (title page, 136 images) and the bacher-works transcription. Not searched yet: other copies
 why: The index of Bible verses to Bacher's *Agada* volumes, with an index of names to the *Babylonian Amoraim*. With links it shows, for each verse, which sages explained it.
