@@ -9,7 +9,7 @@ reader: https://openseforim.org/maaseh-shimshon/
 added: 27-Nov-2026
 checked: 10-Dec-2026: the typed text of Project Ben-Yehuda compared with the HebrewBooks scan
 why: Ramḥal's youthful biblical drama on Samson, written to illustrate his treatise on rhetoric, *Leshon Limmudim*. One of the first modern Hebrew plays.
-scans: [HebrewBooks 44075](https://www.hebrewbooks.org/44075); manuscript Frankfurt Ms. hebr. oct. 15.
+scans: [HebrewBooks 44075](https://www.hebrewbooks.org/44075); manuscript Frankfurt Ms. hebr. oct. 15 ([images](https://nbn-resolving.de/urn:nbn:de:hebis:30:2-8092); the play is on fols. 117v–145v, PDF pages 236–292).
 existing: Typed text at [Project Ben-Yehuda](https://benyehuda.org/read/7800) and [Hebrew Wikisource](https://he.wikisource.org/wiki/%D7%9E%D7%A2%D7%A9%D7%94_%D7%A9%D7%9E%D7%A9%D7%95%D7%9F).
 ---
 
