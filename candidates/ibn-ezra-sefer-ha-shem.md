@@ -31,3 +31,5 @@ existing: No digital Hebrew text found: not on Sefaria, Hebrew Wikisource or Pro
 - The content (number theory, letter shapes, grammar) needs diagrams and notes.
 
 **Sources for the date and place:** the Posen Library (1148; the colophon names Béziers and two patrons, Abraham son of Ḥayim and Isaac son of Judah). The edition is described as the first on its own title page ("Zum erstenmal herausgegeben"), quoted in the Munich record. Levin's page numbers are from the Google Books catalogue.
+
+**Rashi script: a second reader to test.** Dicta has a free model for Rashi script, *DictaRashi* ([dicta_ocr](https://github.com/Dicta-Israel-Center-for-Text-Analysis/dicta_ocr), for the program Tesseract; Dicta reports 0.62% wrong letters). Read a few pages with it and with Kraken, and take the better one. The model's licence is CC BY-NC 4.0: settle before use whether it fits a text that we also sell. (Added 27-Dec-2026; not tested by us.)

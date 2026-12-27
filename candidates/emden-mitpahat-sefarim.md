@@ -15,3 +15,5 @@ existing: Hebrew text on [Sefaria](https://www.sefaria.org/Mitpachat_Sefarim), c
 ---
 
 Start from the Wikisource text (credit it and keep CC BY-SA for the text), check it against the 1768 scan, and finish the English from where the CC0 community translation stops. Short enough to finish. Suggested by the owner, 9-Dec-2026.
+
+**Rashi script: a second reader to test.** Dicta has a free model for Rashi script, *DictaRashi* ([dicta_ocr](https://github.com/Dicta-Israel-Center-for-Text-Analysis/dicta_ocr), for the program Tesseract; Dicta reports 0.62% wrong letters). Read a few pages with it and with Kraken, and take the better one. The model's licence is CC BY-NC 4.0: settle before use whether it fits a text that we also sell. (Added 27-Dec-2026; not tested by us.)

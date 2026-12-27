@@ -3,7 +3,7 @@ title: Samuel Krauss, *Griechische und lateinische Lehnwörter im Talmud, Midras
 author: Samuel Krauss, with notes by Immanuel Löw
 published: 2 vols., Berlin 1898–99
 language: German, with Hebrew, Aramaic, Greek and Latin
-status: started
+status: done
 reader: https://openseforim.org/krauss-lehnwoerter/
 added: 31-Oct-2026
 checked: 31-Oct-2026; 29-Nov-2026: krauss-works transcription (owner's suggestion); 30-Nov-2026: krauss-works part II checked against the scan (p. 289); 1-Dec-2026: krauss-works version 1.2.0 (owner's update)

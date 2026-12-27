@@ -19,3 +19,5 @@ existing: Part II only: typed from Krengel's edition on [Hebrew Wikisource](http
 **Rashi script.** Ḥida's glosses and Benjacob's sigla are in small Rashi type. In a check of a volunteer pilot (Part I, entries 1–20, 1-Dec-2026) against the 1864 scan, most errors were in that layer: a whole gloss paragraph left out, words dropped, and almost all sigla misread (Rashi alef read as ḥet, shin as samekh, שם "ibid." as סס). Check every page column by column for missing blocks, and read the sigla with Benjacob's key.
 
 A volunteer pilot of Part I (letter Alef) started in Nov-2026; a revised version of entries 1–20 is expected.
+
+**Rashi script: a second reader to test.** Dicta has a free model for Rashi script, *DictaRashi* ([dicta_ocr](https://github.com/Dicta-Israel-Center-for-Text-Analysis/dicta_ocr), for the program Tesseract; Dicta reports 0.62% wrong letters). Read a few pages with it and with Kraken, and take the better one. The model's licence is CC BY-NC 4.0: settle before use whether it fits a text that we also sell. (Added 27-Dec-2026; not tested by us.)

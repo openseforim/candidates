@@ -17,3 +17,5 @@ existing: Not in Project Ben-Yehuda, Hebrew Wikisource, or Sefaria. **No complet
 **Scope and character.** Written in Italian Renaissance style, the book combines a chain of Jewish tradition from Creation to 1587 with legendary material, world chronology, and essays on astronomy, the soul, magic, and natural philosophy—making it both a primary historiographical source and a frequent foil for 19th-century *Wissenschaft* critics (Rapoport, Zunz, Weiss).
 
 **Copyright.** Ibn Yaḥya died c. 1587, and all pre-1931 printings (Venice 1587 through Warsaw 1889) are fully in the public domain.
+
+**Rashi script: a second reader to test.** Dicta has a free model for Rashi script, *DictaRashi* ([dicta_ocr](https://github.com/Dicta-Israel-Center-for-Text-Analysis/dicta_ocr), for the program Tesseract; Dicta reports 0.62% wrong letters). Read a few pages with it and with Kraken, and take the better one. The model's licence is CC BY-NC 4.0: settle before use whether it fits a text that we also sell. (Added 27-Dec-2026; not tested by us.)

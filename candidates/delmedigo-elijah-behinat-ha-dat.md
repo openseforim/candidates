@@ -19,3 +19,5 @@ existing: No transcription found online (not in the part of the Sefaria index re
 **Risks:** Reggio's notes may be in Rashi script or small type; the text is short, so the cost is low. The Ross edition shows the printed text is incomplete; say so in the reader.
 
 **Pair:** read with Joseph Solomon Delmedigo's *Maẓref la-Ḥokhmah*, a reply to it (`delmedigo-yashar-novelot-hokhmah.md`).
+
+**Rashi script: a second reader to test.** Dicta has a free model for Rashi script, *DictaRashi* ([dicta_ocr](https://github.com/Dicta-Israel-Center-for-Text-Analysis/dicta_ocr), for the program Tesseract; Dicta reports 0.62% wrong letters). Read a few pages with it and with Kraken, and take the better one. The model's licence is CC BY-NC 4.0: settle before use whether it fits a text that we also sell. (Added 27-Dec-2026; not tested by us.)
