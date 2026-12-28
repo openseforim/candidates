@@ -4,7 +4,8 @@ title_he: שער השיר
 author: Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi, Abraham ibn Ezra and others (10th–13th centuries)
 published: H. Brody and K. Albrecht, *Sha'ar ha-Shir*: in German, *Die neuhebräische Dichterschule der spanisch-arabischen Epoche*, Leipzig 1905; in English, *The New-Hebrew School of Poets of the Spanish-Arabian Epoch*, Leipzig, London and New York 1906
 language: Hebrew (the editors' notes are in English)
-status: researched
+status: started
+reader: https://openseforim.org/golden-age-poems/
 added: 28-Dec-2026
 checked: 28-Dec-2026: the archive.org scan of the 1906 edition (contents, preface, the alphabetic list of poems, two pages of text), the Project Ben-Yehuda catalogue for the famous poems, the Online Books Page, web search for editions and translations. The HathiTrust scans were not opened.
 why: The famous worldly poetry of the Hebrew Golden Age in one reader: wine, love, friendship, war, grief, exile and riddles, written in the language of the Bible and the metres of Arabic verse. A vizier writes from the battlefield, a sixteen-year-old despairs, and Halevi crosses the sea.
