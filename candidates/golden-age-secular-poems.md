@@ -1,9 +1,9 @@
 ---
-title: Secular Hebrew Poems of Medieval Spain, from Brody and Albrecht, *Sha'ar ha-Shir*
+title: *Secular Hebrew Poems of Medieval Spain* (from Brody and Albrecht's anthology, 1906)
 title_he: שער השיר
-author: Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi, Abraham ibn Ezra and others (10th–13th centuries); ed. Heinrich Brody (1868–1942) and Karl Albrecht (1859–1931)
-published: *Die neuhebräische Dichterschule der spanisch-arabischen Epoche*, Leipzig 1905; in English, *The New-Hebrew School of Poets of the Spanish-Arabian Epoch*, Leipzig, London and New York 1906
-language: Hebrew; the editors' notes in English (1906) or German (1905)
+author: Samuel ha-Nagid, Solomon ibn Gabirol, Moses ibn Ezra, Judah Halevi, Abraham ibn Ezra and others (10th–13th centuries)
+published: H. Brody and K. Albrecht, *Sha'ar ha-Shir*: in German, *Die neuhebräische Dichterschule der spanisch-arabischen Epoche*, Leipzig 1905; in English, *The New-Hebrew School of Poets of the Spanish-Arabian Epoch*, Leipzig, London and New York 1906
+language: Hebrew (the editors' notes are in English)
 status: researched
 added: 28-Dec-2026
 checked: 28-Dec-2026: the archive.org scan of the 1906 edition (contents, preface, the alphabetic list of poems, two pages of text), the Project Ben-Yehuda catalogue for the famous poems, the Online Books Page, web search for editions and translations. The HathiTrust scans were not opened.
@@ -29,6 +29,6 @@ existing: Hebrew: Project Ben-Yehuda has large collections of the main poets, ma
 
 **Famous poems that are not in the book** could be added from other free prints: Halevi's לבי במזרח and ציון הלא תשאלי (Brody's *Diwan*); Ibn Gabirol's נחר בקראי גרוני and כתב סתיו (Bialik and Ravnitzky, 1923 on); Abraham ibn Ezra's גלגל ומזלות ([Egers 1886](https://digital.ub.uni-potsdam.de/298514?lang=en), or Rosin); ha-Nagid's אלוה עז (Harkavy 1879, or Brody 1910).
 
-**Copyright.** The edition is from 1905–06 and both editors died more than 70 years ago. Take the Hebrew from this print, not from a modern edition.
+**Copyright.** The edition is from 1905–06 and both editors died more than 70 years ago (Brody 1942, Albrecht 1931). Take the Hebrew from this print, not from a modern edition.
 
 **Relation to other works.** Halevi's *Diwan* is a candidate of its own, and his poems here could be its pilot. The pieces from al-Ḥarizi may overlap with our *Taḥkemoni*: compare before they are translated.
