@@ -4,8 +4,8 @@ title_he: חי בן מקיץ
 author: Abraham ibn Ezra (1089/1092–1164)
 published: written probably before 1140; earliest print found: Amsterdam 1733 (in *Tzel ha-Olam*); Constantinople 1736 (at the end of *Reshit Ḥokhmah*, under the name of Solomon ibn Gabirol); Berlin 1766/67; ed. B. Goldberg, *Ḥefes Matmonim*, Berlin 1845; ed. J. Egers, *Diwan*, Berlin 1886; ed. D. Rosin, *Reime und Gedichte*, Breslau 1891; ed. D. Kahana, Warsaw 1894; critical ed. Israel Levin, Tel Aviv 1983
 language: Hebrew
-status: researched
-stage: Color images of two complete manuscripts found (Vatican, 14th century; Berlin); clean old print and an old German translation found; text to be made
+status: started
+reader: https://openseforim.org/hai-ben-mekitz/
 added: 29-Dec-2026
 checked: 29-Dec-2026: opened: the Berlin manuscript (record, manifest, five pages of the text), the Vatican manuscript (record, first and last page of the text), Steinschneider's and Neubauer's catalogues, Egers 1886, Rosin 1891, Kahana 1894 (OCR), Hebrew Wikisource, Project Ben-Yehuda, HebrewBooks, the Budapest record of the Berlin print, the Stanford Encyclopedia, Sela and Freudenthal's list. Not opened: the NLI catalogue of manuscripts (Ktiv), the Bodleian site, Levin 1983, Hughes 2004, the prints of 1733 and 1736.
 why: A guided journey through the universe, written in the 12th century. The narrator leaves home, meets an old man whom age has not touched, drinks from the spring of life, and climbs through earth, water, air, fire and the planets, each a kingdom with its own people, to the angels and to God. Ibn Ezra took the plan from Avicenna's Arabic tale *Ḥayy ibn Yaqẓān* and retold it in the words of the Bible.
@@ -59,3 +59,5 @@ Rosin says that the Oxford manuscript and the old prints agree in the main, and 
 - The Berlin server limits fast requests for images (error 429): fetch the eight images slowly.
 
 **First step:** read Levin's introduction (1983) on the two forms of the text; save the other six Berlin images and Rosin; then transcribe the rest of the Berlin manuscript.
+
+**29-Dec-2026, started:** <https://openseforim.org/hai-ben-mekitz/>. Part 1 (Rosin, lines 1-179) is published. All eight images of the Berlin manuscript and Rosin are on disk; the English was compared with Rosin.
