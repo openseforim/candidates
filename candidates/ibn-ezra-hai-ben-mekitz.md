@@ -3,7 +3,7 @@ title: Abraham ibn Ezra, *Ḥai ben Mekitz*
 title_he: חי בן מקיץ
 author: Abraham ibn Ezra (1089/1092–1164)
 published: written probably before 1140; earliest print found: Amsterdam 1733 (in *Tzel ha-Olam*); Constantinople 1736 (at the end of *Reshit Ḥokhmah*, under the name of Solomon ibn Gabirol); Berlin 1766/67; ed. B. Goldberg, *Ḥefes Matmonim*, Berlin 1845; ed. J. Egers, *Diwan*, Berlin 1886; ed. D. Rosin, *Reime und Gedichte*, Breslau 1891; ed. D. Kahana, Warsaw 1894; critical ed. Israel Levin, Tel Aviv 1983
-language: Hebrew, in rhymed prose; the manuscript has short headings in Judeo-Arabic
+language: Hebrew
 status: researched
 stage: Color images of two complete manuscripts found (Vatican, 14th century; Berlin); clean old print and an old German translation found; text to be made
 added: 29-Dec-2026
