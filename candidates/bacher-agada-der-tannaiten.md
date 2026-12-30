@@ -3,8 +3,8 @@ title: Wilhelm Bacher, *Die Agada der Tannaiten*
 author: Wilhelm (Binyamin Ze'ev) Bacher (1850–1913)
 published: 2 vols., Strassburg 1884–90; vol. 1 2nd ed. 1903
 language: German, with Hebrew and Aramaic
-status: researched
-queue: 1
+status: started
+reader: https://openseforim.org/bacher-tannaiten/
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource and the Project Ben-Yehuda catalogue; 15-Dec-2026: the bacher-works transcription
 why: The aggadic teachings of every tanna, sage by sage, from Hillel and Shammai to Judah ha-Nasi, with the sources in full. Still the standard collection for rabbinic thought and the sages' biographies, and never in English.
