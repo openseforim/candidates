@@ -5,7 +5,7 @@ published: 3 vols., Strassburg 1892–99
 language: German, with Hebrew and Aramaic
 status: researched
 queue: 1
-stage: "Next: starts when *Die Agada der Tannaiten* is complete (decided 30-Dec-2026). German transcription on disk"
+stage: "In work since 31-Dec-2026: German transcription and scans checked and prepared; translation of volume I next"
 added: 24-Nov-2026
 checked: 24-Nov-2026: archive.org, Open Library, the HathiTrust volumes API, Sefaria, Wikisource and the Project Ben-Yehuda catalogue; 15-Dec-2026: the bacher-works transcription
 why: The aggadah of the amoraim of the Land of Israel, sage by sage, from the generation after Judah ha-Nasi to the end of the amoraic period. The fullest guide to the Yerushalmi and the classical midrashim.
